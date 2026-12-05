@@ -631,13 +631,13 @@ body {
 
 <div class="app">
   <aside class="panel">
-    <div class="brand-badge">✦ Smart Math Worksheet</div>
+    <div class="brand-badge">✦ Math Phanom Worksheet</div>
     <h1>สร้างใบงานแยกตัวประกอบพหุนาม</h1>
     <p class="sub">ปรับแต่งรูปแบบโจทย์ พื้นที่แสดงวิธีทำ และส่งออก A4 ได้ทันที</p>
 
     <div class="field">
       <label for="schoolName">ชื่อรายวิชา / หัวข้อย่อย</label>
-      <input id="schoolName" type="text" value="คณิตศาสตร์พื้นฐาน • การแยกตัวประกอบของพหุนามดีกรีสอง" placeholder="ระบุชื่อรายวิชาหรือระดับชั้น">
+      <input id="schoolName" type="text" value="คณิตศาสตร์ • การแยกตัวประกอบของพหุนามดีกรีสอง" placeholder="ระบุชื่อรายวิชาหรือระดับชั้น">
     </div>
 
     <div class="field">
@@ -920,7 +920,7 @@ function render() {
   const levelNames = { easy: "ระดับง่าย", medium: "ระดับปานกลาง", hard: "ระดับท้าทาย" };
   const levelText = levelNames[$("level").value];
   const isWorkMode = $("layoutStyle").value === "work";
-  const subtitle = $("schoolName").value.trim() || "คณิตศาสตร์พื้นฐาน • การแยกตัวประกอบของพหุนามดีกรีสอง";
+  const subtitle = $("schoolName").value.trim() || "คณิตศาสตร์ • การแยกตัวประกอบของพหุนามดีกรีสอง";
 
   $("total").textContent = `${worksheets.length} แผ่น • ${$("count").value || 10} ข้อต่อแผ่น`;
 
@@ -968,7 +968,7 @@ function render() {
       </div>
 
       <footer class="sheet-footer">
-        <span>ฝึกสังเกตรูปแบบพหุนามและตรวจสอบคำตอบด้วยการคูณกลับ</span>
+        <span>ครูศุภชัย  เรืองเดช โรงเรียนพนมศึกษา</span>
         <span class="formula-hint">A<sup>2</sup> − B<sup>2</sup> = (A − B)(A + B)</span>
       </footer>
     </section>
